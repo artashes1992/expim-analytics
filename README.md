@@ -9,7 +9,7 @@
 
 Себестоимость считается по FIFO, а любую сумму можно раскрыть до операций, из которых она сложилась.
 
-- **Прототип:** {{DEMO_URL}} — открывается в браузере, установка не нужна.
+- **Прототип:** https://expim-analytics.vercel.app — открывается в браузере, установка не нужна.
 - **Код:** https://github.com/artashes1992/expim-analytics
 - **Задание 1 (архитектура и БД):** [docs/architecture.md](docs/architecture.md), [docs/database.md](docs/database.md), [sql/schema.sql](sql/schema.sql)
 - **Задание 3 (развитие и эксплуатация):** [docs/answers.md](docs/answers.md)
