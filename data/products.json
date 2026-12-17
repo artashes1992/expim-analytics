@@ -1,0 +1,21 @@
+{
+  "_note": "Справочник товаров и их идентификаторы на маркетплейсах (у одного товара на Ozon и WB разные id).",
+  "products": [
+    {
+      "sku": "TOVAR-A",
+      "name": "Товар А",
+      "offers": [
+        { "marketplace": "ozon", "external_id": "1784533001" },
+        { "marketplace": "wb", "external_id": "245101001" }
+      ]
+    },
+    {
+      "sku": "TOVAR-B",
+      "name": "Товар Б",
+      "offers": [
+        { "marketplace": "ozon", "external_id": "1784533002" },
+        { "marketplace": "wb", "external_id": "245101002" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.*
+TASK.md
+STATUS.md
+ZADANIE.txt

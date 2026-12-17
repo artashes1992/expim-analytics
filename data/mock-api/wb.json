@@ -1,0 +1,12 @@
+{
+  "_note": "Имитация отчёта о продажах Wildberries для прототипа: строки продаж и удержаний. Структура упрощена и только напоминает реальную; при подключении поля сверяются с документацией WB. Суммы в рублях.",
+  "period": { "from": "2026-12-01", "to": "2026-12-07" },
+  "sales": [
+    { "srid": "wb-5f3e1c2a-0001", "sale_dt": "2026-12-06", "nm_id": 245101001, "sa_name": "TOVAR-A", "doc_type_name": "Продажа", "quantity": 1, "retail_price_withdisc_rub": 1500 }
+  ],
+  "deductions": [
+    { "rrd_id": 3100000001, "srid": "wb-5f3e1c2a-0001", "date": "2026-12-06", "nm_id": 245101001, "kind": "commission", "amount": 150 },
+    { "rrd_id": 3100000002, "srid": "wb-5f3e1c2a-0001", "date": "2026-12-06", "nm_id": 245101001, "kind": "logistics", "amount": 50 },
+    { "rrd_id": 3100000003, "srid": "wb-5f3e1c2a-0001", "date": "2026-12-06", "nm_id": 245101001, "kind": "advertising", "amount": 100 }
+  ]
+}
